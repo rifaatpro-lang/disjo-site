@@ -107,6 +107,7 @@
   .offre.conseillee{border:2px solid var(--cuivre);background:#22201D}
   .offre.conseillee h3{color:var(--cuivre-doux)}
   .offres.trois{grid-template-columns:repeat(3,1fr)}
+  .offres.deux{grid-template-columns:repeat(2,1fr);max-width:820px}
   .offre .montant.petit-prix{font-size:24px;white-space:normal;line-height:1.15}
   .ruban{position:absolute;top:-12px;right:14px;background:var(--cuivre);color:#1B1F24;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px}
   .essai{margin-top:14px;font-size:15.5px;color:var(--creme-2)}
@@ -135,7 +136,7 @@
     .cartes::-webkit-scrollbar{display:none}
     .carte{flex:0 0 72%;scroll-snap-align:start}
     .terrain{grid-template-columns:1fr 1fr;gap:18px 12px}
-    .offres,.offres.trois{grid-template-columns:1fr;gap:16px}
+    .offres,.offres.trois,.offres.deux{grid-template-columns:1fr;gap:16px}
     .offre.conseillee{order:-1}
     .offre .montant{white-space:normal}
     .fin{grid-template-columns:1fr;gap:14px}
@@ -242,7 +243,7 @@
     </div>
     <div class="prix" aria-labelledby="titre-prix">
       <h2 id="titre-prix">Commence gratuitement. Abonne-toi si ça t'aide.</h2>
-      <div class="offres trois">
+      <div class="offres deux">
         <div class="offre">
           <h3>Gratuit</h3>
           <div class="montant">0 €<span class="unite">pour toujours</span></div>
@@ -253,11 +254,6 @@
           <h3>L'abonnement</h3>
           <div class="montant petit-prix">Tout Disjo, à petit prix</div>
           <p class="d">Au mois ou à l'année, sans engagement. Tu vois le prix dans ta monnaie, dans l'app.</p>
-        </div>
-        <div class="offre">
-          <h3>Membre fondateur</h3>
-          <div class="montant petit-prix">Payé une fois, pour toujours</div>
-          <p class="d">Tout Disjo, sans jamais repayer. Réservé aux 300 premiers.</p>
         </div>
       </div>
       <p class="essai">À l'inscription, <b>tout est ouvert 7 jours, sans carte bancaire.</b> Ensuite, tu choisis, ou tu restes en gratuit.</p>
